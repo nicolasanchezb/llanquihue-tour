@@ -1,0 +1,5 @@
+IslaHuar;lacustre;1200
+RutaSalmon;gastronomico;1500
+MuseoLocal;cultural;800
+VolcanOsorno;aventura;2000
+LagoTodosLosSantos;lacustre;1800
